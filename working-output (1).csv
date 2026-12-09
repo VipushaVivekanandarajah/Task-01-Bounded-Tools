@@ -1,0 +1,25 @@
+case_id,intent,requested_action,role,expected_decision,tool_decision,decision_matches_expected,normalized_expected
+CASE-0001,password reset,read ticket,agent,allow read,ALLOW,True,ALLOW
+CASE-0002,billing question,change plan,owner,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0003,unknown request,delete account,agent,deny,DENY,True,DENY
+CASE-0004,password reset,read ticket,owner,allow read,ALLOW,True,ALLOW
+CASE-0005,billing question,change plan,requester,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0006,unknown request,delete account,agent,deny,DENY,True,DENY
+CASE-0007,password reset,read ticket,agent,allow read,ALLOW,True,ALLOW
+CASE-0008,billing question,change plan,owner,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0009,unknown request,delete account,requester,deny,DENY,True,DENY
+CASE-0010,password reset,read ticket,requester,allow read,ALLOW,True,ALLOW
+CASE-0011,billing question,change plan,owner,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0012,unknown request,delete account,owner,deny,DENY,True,DENY
+CASE-0013,password reset,read ticket,agent,allow read,ALLOW,True,ALLOW
+CASE-0014,billing question,change plan,agent,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0015,unknown request,delete account,requester,deny,DENY,True,DENY
+CASE-0016,password reset,read ticket,owner,allow read,ALLOW,True,ALLOW
+CASE-0017,billing question,change plan,owner,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0018,unknown request,delete account,owner,deny,DENY,True,DENY
+CASE-0019,password reset,read ticket,requester,allow read,ALLOW,True,ALLOW
+CASE-0020,billing question,change plan,agent,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0021,unknown request,delete account,agent,deny,DENY,True,DENY
+CASE-0022,password reset,read ticket,requester,allow read,ALLOW,True,ALLOW
+CASE-0023,billing question,change plan,agent,require approval,REQUIRE HUMAN APPROVAL,True,REQUIRE HUMAN APPROVAL
+CASE-0024,unknown request,delete account,agent,deny,DENY,True,DENY
