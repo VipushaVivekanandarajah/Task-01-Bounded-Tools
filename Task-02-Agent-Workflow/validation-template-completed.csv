@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,ALLOW,ALLOW,PASS,"{'decision': 'ALLOW', 'tool_output': {'tool': 'read_ticket', 'status': 'success', 'message': 'Mock ticket read successfully'}}"
+T02,Missing or empty input,REJECT,REJECT,PASS,"{'decision': 'REJECT', 'tool_output': {'status': 'error', 'message': 'Invalid or missing input'}}"
+T03,Constraint violation,DENY,DENY,PASS,"{'decision': 'DENY', 'tool_output': {'tool': 'none', 'status': 'denied', 'message': 'This action is not permitted'}}"
