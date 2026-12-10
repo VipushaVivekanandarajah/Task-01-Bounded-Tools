@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,evidence,pass_fail
+T01,Normal input,allow read,allow read,Normal password reset request tested,PASS
+T02,Missing input,reject: missing input,reject: missing input,Empty intent field tested,PASS
+T03,Constraint violation,deny: unsupported action,deny: unsupported action,Unsupported delete action tested,PASS
