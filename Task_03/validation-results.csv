@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,ALLOW,ALLOW,PASS,read ticket returned ALLOW
+T02,Missing or empty input,REJECT,REJECT,PASS,Missing requested_action returned REJECT
+T03,Constraint violation,DENY,DENY,PASS,Agent requesting delete account returned DENY
